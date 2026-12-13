@@ -1,6 +1,6 @@
 ### Gerhard Lanz
 
-Geospatial systems architect. I build spatial systems people actually use.
+Geospatial Systems Architect. I build spatial systems people actually use.
 
 **Working with**
 ArcGIS Enterprise and Online · Survey123 and XLSForm · Experience Builder
