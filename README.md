@@ -1,7 +1,6 @@
 ### Gerhard Lanz
 
-Geospatial systems architect in Aotearoa New Zealand. I design and build
-spatial systems that people actually use.
+Geospatial systems architect. I build spatial systems people actually use.
 
 **Working with**
 ArcGIS Enterprise and Online · Survey123 and XLSForm · Experience Builder
